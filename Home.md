@@ -35,7 +35,7 @@ SpriteStudio5.6に搭載されたショートカットキーカスタマイズ�
     SpriteStudio起動時に作成されるSsKeyBindings.xmlを選択します。  
     ファイルの読み込みに成功するとショートカットキー一覧が表示されます。
     - Windowsでは以下のフォルダに作成されます。  
-      マイドキュメント/SpriteStudio/  
+      ドキュメント/SpriteStudio/  
     - MacOSXでは以下のフォルダに作成されます。  
       書類/SpriteStudio/  
 
