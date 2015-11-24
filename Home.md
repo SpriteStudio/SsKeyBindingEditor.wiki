@@ -21,10 +21,13 @@ SpriteStudio5.6に搭載されたショートカットキーカスタマイズ�
  以下からダウンロードして下さい。  
   - Windows版  
  [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditor/blob/master/Tools/SsKeyBindingEditor.zip?raw=true)  
+  - Mac版  
+ [ダウンロード](https://github.com/SpriteStudio/SsKeyBindingEditor/blob/master/Tools/SsKeyBindingEditor_Mac.zip?raw=true)  
 
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
   Windows版	：7、8.1  
+  Mac版	：10.11.1  
 
 ## <a name="procedure">使い方  
 - １．SsKeyBindingEditorを実行しショートカットキー設定ファイルを選択します。  
