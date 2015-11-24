@@ -36,22 +36,20 @@ SpriteStudio5.6に搭載されたショートカットキーカスタマイズ�
     - MacOSXでは以下のフォルダに作成されます。  
       書類/SpriteStudio/  
 
-- ２．キー設定を編集します。
-  同じキー設定を複数設定する事はできません。反映ボタン操作時のメッセージを元に修正してください。
+- ２．キー設定を編集します。  
+  同じキー設定を複数設定する事はできません。反映ボタン操作時のメッセージを元に修正してください。  
   - 設定を初期化するボタン  
     ショートカットキー設定を初期配置に戻します。  
 
-- ３．SpriteStudioに反映させる
+- ３．SpriteStudioに反映させる  
   - 現在の設定を保存しSS5へ反映させるボタン  
-    設定を保存しSpriteStudioに反映させます。
+    設定を保存しSpriteStudioに反映させます。  
     こちらを押さずにアプリケーションを終了すると変更が失われてしまうのでご注意ください。  
-    変更後に次回SpriteStudioを起動するとキー設定が反映されます。
-
+    変更後に次回SpriteStudioを起動するとキー設定が反映されます。  
 
 - 設定の保存  
-終了ボタンを押して終了する事でテクスチャ設定が保存されます。  
+終了ボタンを押して終了する事でキー設定ファイルのパスが保存されます。  
 コンバータのフォルダに作成されるconfigファイルを削除すると設定が初期化されます。  
-
 
 ## <a name="note">ご注意  
 
@@ -60,10 +58,10 @@ SpriteStudio5.6に搭載されたショートカットキーカスタマイズ�
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/SsMergeTool/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
-<a href="https://github.com/SpriteStudio/SsMergeTool/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
-<a href="https://github.com/SpriteStudio/SsMergeTool/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
-<a href="https://github.com/SpriteStudio/SsMergeTool/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
+### <a href="https://github.com/SpriteStudio/SsKeyBindingEditor/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
+<a href="https://github.com/SpriteStudio/SsKeyBindingEditor/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/SsKeyBindingEditor/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/SsKeyBindingEditor/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
 同じ内容の質問があった場合、何か追加情報がある場合はコメントに書いて下さい。  
 
 ### 質問、不具合、要望を投稿する方法
@@ -77,12 +75,12 @@ SpriteStudio5.6に搭載されたショートカットキーカスタマイズ�
 - 投稿する  
 Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し、Leave a comment に詳細を記入します。  
 [Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
-  - <a href="https://github.com/SpriteStudio/SsMergeTool/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
+  - <a href="https://github.com/SpriteStudio/SsKeyBindingEditor/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
 ![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
 
 - 再現データの添付が必要な場合  
   - ウェブテクノロジの専用メールアドレス `github-spritestudio@webtech.co.jp` に添付して送付してください。  
- - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SsMergeTool]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SsKeyBindingEditor]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
 
