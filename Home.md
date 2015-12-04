@@ -27,7 +27,7 @@ SpriteStudio5.6に搭載されたショートカットキーカスタマイズ�
 ## <a name="behavior">動作を確認している環境  
 - 動作を確認しているOSのバージョン  
   Windows版	：7、8.1  
-  「MSVCR110.dllがないため、プログラムが開始できません」と表示され実行できない場合は[こちらのFAQ(https://github.com/SpriteStudio/PSDtoSS/issues/11)を参照してください。]  
+  「MSVCR110.dllがないため、プログラムが開始できません」と表示され実行できない場合は[こちらのFAQ](https://github.com/SpriteStudio/PSDtoSS/issues/11)を参照してください。  
 
   Mac版	：10.11.1  
   アプリケーションに入れずに解凍したフォルダのままお使いください。  
