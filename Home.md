@@ -60,6 +60,13 @@ SpriteStudio5.6に搭載されたショートカットキーカスタマイズ�
 
 ## <a name="osshortcut">OS固有の操作一覧  
 
+各OSには固有のショートカットキーが存在しており、これらと設定が同じ場合OSの操作が優先されます。  
+以下のページを参考に操作が同じにならないようにショートカットキーをカスタマイズしてください。  
+- Windows
+  [https://www.microsoft.com/ja-jp/enable/products/keyboard/default.aspx?navIndex=4](https://www.microsoft.com/ja-jp/enable/products/keyboard/default.aspx?navIndex=4)
+- Mac
+  [https://support.apple.com/ja-jp/HT201236](https://support.apple.com/ja-jp/HT201236)
+
 ## <a name="note">ご注意  
 
 - ツールのフォルダにあるファイルを編集、削除しないでください。  
