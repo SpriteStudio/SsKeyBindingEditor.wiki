@@ -65,12 +65,16 @@ SpriteStudio5.6に搭載されたショートカットキーカスタマイズ�
 - Windows
   [https://www.microsoft.com/ja-jp/enable/products/keyboard/default.aspx?navIndex=4](https://www.microsoft.com/ja-jp/enable/products/keyboard/default.aspx?navIndex=4)
 - Mac
-  [https://support.apple.com/ja-jp/HT201236](https://support.apple.com/ja-jp/HT201236)
+  [https://support.apple.com/ja-jp/HT201236](https://support.apple.com/ja-jp/HT201236)  
+
 
 ## <a name="note">ご注意  
 
 - ツールのフォルダにあるファイルを編集、削除しないでください。  
   SsStringTable.ja.dat、SsStringTable.en.datはツールの起動に必要なファイルです。編集、削除をしないでください。  
+
+- Macでの制限  
+  修飾キーに option キー単体を指定した場合、fn キーを押しながら、もしくは、メインメニューを出した状態でないと動作しませんのでご注意ください。
 
 ## <a name="inquiry">お問い合わせ
 
