@@ -33,8 +33,8 @@ SpriteStudio5.6に搭載されたショートカットキーカスタマイズ�
   アプリケーションに入れずに解凍したフォルダのままお使いください。  
 
 ## <a name="procedure">使い方  
-- **ご注意：カスタムの設定ファイルを作るためにログインユーザー毎に一度 SpriteStudio の v5.6 以降を起動する必要があります。**
-[OPTPiX Help Center - SsKeyBindingEditor でショートカットキーを設定する](http://www.webtech.co.jp/help/ja/spritestudio/guide/tool/sskeybindingeditor/)を参照してください。
+- **ご注意：カスタムの設定ファイルを作るためにログインユーザー毎に一度 SpriteStudio の v5.6 以降を起動する必要があります。**  
+[OPTPiX Help Center - SsKeyBindingEditor でショートカットキーを設定する](http://www.webtech.co.jp/help/ja/spritestudio/guide/tool/sskeybindingeditor/)を参照してください。  
 
 ## <a name="osshortcut">OS固有の操作一覧  
 
